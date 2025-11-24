@@ -100,9 +100,12 @@ if (dartNumero > 30  && dartNombre == 'Inge JC') {
   }
 
 
- var myclass = myClass('Inge', 25);
+ var myclass = MyClass('Inge', 25);
  print(myclass.nombre);
   print(myclass.edad);
+
+  String? myOptionalString;
+  print(myOptionalString  );
 }
 
 void funcionHolaMundo() {
@@ -114,9 +117,15 @@ String funcionRetornaNombre() {
 }
 
 
-class myClass() {
+class MyClass() {
   String nombre;
   int edad;
 
-  myClass(this.nombre, this.edad);
+  MyClass(this.nombre, this.edad) {}
+}
+
+enum MyEnum {
+  opcion1,
+  opcion2,
+  opcion3
 }
