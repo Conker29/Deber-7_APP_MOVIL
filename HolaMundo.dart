@@ -117,11 +117,11 @@ String funcionRetornaNombre() {
 }
 
 
-class MyClass() {
+class MyClass  {
   String nombre;
   int edad;
 
-  MyClass(this.nombre, this.edad) {}
+  MyClass(this.nombre, this.edad);
 }
 
 enum MyEnum {
