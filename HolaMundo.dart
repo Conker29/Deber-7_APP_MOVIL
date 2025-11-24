@@ -88,6 +88,20 @@ if (dartNumero > 30  && dartNombre == 'Inge JC') {
   myMap2['edad'] = 30;
   myMap2['año'] = 2024;
 
+
+  for (final name in myList) {
+    print(name);
+
+  }
+  var myCounter = 0;
+  while (myCounter <= dartNumero ){
+    print(myCounter);
+    myCounter ++;
+  }
+
+
+
+  
 }
 
 void funcionHolaMundo() {
